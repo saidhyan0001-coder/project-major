@@ -2,6 +2,8 @@
 
 Guest-facing hotel room-service ordering with a React + TypeScript website, FastAPI API, persistent SQLAlchemy database, guarded Gemini conversation service, browser speech controls, and optional camera-based AprilTag room verification. **There is no ROS 2, Nav2, robot navigation, or robot task dispatch in this project.**
 
+**Companion robotics project:** [HotelBot — ROS 2 Delivery Robot](https://github.com/saidhyan0001-coder/hotel-delivery-robot). Explore the separate AMR hardware, navigation, perception and local ROS-connected guest kiosk there. The hosted Willow frontend demonstrates the guest-ordering workflow; it does not currently dispatch the physical robot.
+
 ## Current implementation and honest limits
 
 - The local mock conversation provider supports menu questions and exact menu-name order drafts. It is for development/tests, not an LLM.
